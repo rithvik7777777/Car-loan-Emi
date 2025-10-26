@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Ordering System</title>
+    <!-- Inline CSS -->
+    <style>
+        /* General styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100vh;
+        }
+
+        header {
+            background-color: #ff4500;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .order-section {
+            background-color: white;
+            padding: 40px;
+            margin: 20px auto;
+            width: 90%;
+            max-width: 500px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .order-section h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"], input[type="number"], select {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            background-color: #ff4500;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #e63900;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #333;
+            color: white;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Pizza Ordering System</h1>
+    </header>
+
+    <section class="order-section">
+        <h2>Order Your Favorite Pizza!</h2>
+        <form id="pizza-order-form" action="order.php" method="post">
+            <!-- Pizza Type -->
+            <div class="form-group">
+                <label for="pizza-type">Pizza Type:</label>
+                <select id="pizza-type" name="pizza-type" required>
+                    <option value="Margherita">Margherita</option>
+                    <option value="Pepperoni">Pepperoni</option>
+                    <option value="BBQ Chicken">BBQ Chicken</option>
+                    <option value="Veggie">Veggie</option>
+                    <option value="Hawaiian">Hawaiian</option>
+                </select>
+            </div>
+
+            <!-- Pizza Size -->
+            <div class="form-group">
+                <label for="pizza-size">Pizza Size:</label>
+                <select id="pizza-size" name="pizza-size" required>
+                    <option value="Small">Small</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Large">Large</option>
+                </select>
+            </div>
+
+            <!-- Quantity -->
+            <div class="form-group">
+                <label for="pizza-quantity">Quantity:</label>
+                <input type="number" id="pizza-quantity" name="pizza-quantity" min="1" max="10" value="1" required>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-group">
+                <input type="submit" value="Place Order">
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Pizza Ordering System. All rights reserved.</p>
+    </footer>
+</body>
+</html>
